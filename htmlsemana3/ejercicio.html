@@ -1,0 +1,48 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+  </head>
+  <form action="https://dummyjson.com/test" method="POST">
+    <h1>Formulario de Votación</h1>
+    <p>Complete sus datos y seleccione un candidato para votar.</p>
+
+    <label for="full_name">Nombre completo</label>
+    <br />
+    <input type="text" id="full_name" name="fullName" />
+    <br />
+
+    <label for="email">Correo</label>
+    <br />
+    <input type="text" id="email" name="email" />
+    <br />
+
+    <label for="id_number">Núm. de Identificación</label>
+    <br />
+    <input type="text" id="id_number" name="idNumber" />
+    <br />
+
+    <label for="phone">Teléfono</label>
+    <br />
+    <input type="text" id="phone" name="phone" />
+    <br />
+    <br />
+
+    <h2>Seleccione un candidato</h2>
+
+    <input type="radio" id="candidate1" name="candidate" value="candidato1" />
+    <label for="candidate1">Candidato #1</label>
+    <br />
+
+    <input type="radio" id="candidate2" name="candidate" value="candidato2" />
+    <label for="candidate2">Candidato #2</label>
+    <br />
+
+    <input type="radio" id="candidate3" name="candidate" value="candidato3" />
+    <label for="candidate3">Candidato #3</label>
+    <br />
+    <br />
+
+    <input type="submit" value="Confirmar voto" />
+  </form>
+</html>
