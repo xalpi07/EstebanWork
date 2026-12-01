@@ -1,0 +1,63 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+  </head>
+  <form action="confirmacion.html" method="POST">
+    <h1>Reservación de Hotel</h1>
+    <p>Complete los datos para realizar su reservación.</p>
+
+    <label for="name">Nombre</label>
+    <br />
+    <input type="text" id="name" name="name" />
+    <br />
+
+    <label for="email">Correo</label>
+    <br />
+    <input type="text" id="email" name="email" />
+    <br />
+
+    <label for="arrival">Fecha de llegada</label>
+    <br />
+    <input type="date" id="arrival" name="arrival" />
+    <br />
+
+    <label for="departure">Fecha de salida</label>
+    <br />
+    <input type="date" id="departure" name="departure" />
+    <br />
+    <br />
+
+    <h2>Tipo de habitación</h2>
+
+    <input type="radio" id="standard" name="roomType" value="estandar" />
+    <label for="standard">Estándar</label>
+    <br />
+
+    <input type="radio" id="premium" name="roomType" value="premium" />
+    <label for="premium">Premium</label>
+    <br />
+
+    <input type="radio" id="suite" name="roomType" value="suite" />
+    <label for="suite">Suite</label>
+    <br />
+    <br />
+
+    <h2>Servicios adicionales</h2>
+
+    <input type="checkbox" id="breakfast" name="breakfast" value="desayuno" />
+    <label for="breakfast">Desayuno</label>
+    <br />
+
+    <input type="checkbox" id="wifi" name="wifi" value="wifi" />
+    <label for="wifi">Wifi</label>
+    <br />
+
+    <input type="checkbox" id="parking" name="parking" value="parqueo" />
+    <label for="parking">Parqueo</label>
+    <br />
+    <br />
+
+    <input type="submit" value="Reservar" />
+  </form>
+</html>

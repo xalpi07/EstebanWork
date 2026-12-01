@@ -1,0 +1,44 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+  </head>
+  <form action="gracias.html" method="POST">
+    <h1>Inscripción a un Curso</h1>
+    <p>Complete el formulario para inscribirse.</p>
+
+    <label for="full_name">Nombre completo</label>
+    <br />
+    <input type="text" id="full_name" name="fullName" />
+    <br />
+
+    <label for="email">Correo electrónico</label>
+    <br />
+    <input type="text" id="email" name="email" />
+    <br />
+
+    <label for="id_number">Cédula o ID</label>
+    <br />
+    <input type="text" id="id_number" name="idNumber" />
+    <br />
+    <br />
+
+    <label for="course">Escoja el curso</label>
+    <br />
+    <select name="course" id="course">
+      <option hidden>Seleccione uno</option>
+      <option value="web">Desarrollo Web</option>
+      <option value="redes">Redes</option>
+      <option value="ciberseguridad">Ciberseguridad</option>
+    </select>
+    <br />
+    <br />
+
+    <input type="checkbox" id="terms" name="terms" value="aceptado" />
+    <label for="terms">Acepto los términos y condiciones</label>
+    <br />
+    <br />
+
+    <input type="submit" value="Inscribirme" />
+  </form>
+</html>

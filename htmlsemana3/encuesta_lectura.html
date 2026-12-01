@@ -1,0 +1,44 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+  </head>
+  <form action="resumen.html" method="POST">
+    <h1>Encuesta sobre Hábitos de Lectura</h1>
+    <p>Responda las siguientes preguntas sobre sus hábitos de lectura.</p>
+
+    <label for="name">Nombre</label>
+    <br />
+    <input type="text" id="name" name="name" />
+    <br />
+
+    <label for="age">Edad</label>
+    <br />
+    <input type="text" id="age" name="age" />
+    <br />
+    <br />
+
+    <h2>¿Con qué frecuencia lee libros?</h2>
+
+    <input type="radio" id="daily" name="frequency" value="diario" />
+    <label for="daily">Diario</label>
+    <br />
+
+    <input type="radio" id="weekly" name="frequency" value="semanal" />
+    <label for="weekly">Semanal</label>
+    <br />
+
+    <input type="radio" id="rarely" name="frequency" value="casi_nunca" />
+    <label for="rarely">Casi nunca</label>
+    <br />
+    <br />
+
+    <label for="book">Recomiende su libro favorito</label>
+    <br />
+    <textarea id="book" name="book"></textarea>
+    <br />
+    <br />
+
+    <input type="submit" value="Enviar respuestas" />
+  </form>
+</html>
